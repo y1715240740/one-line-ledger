@@ -2,7 +2,8 @@
 
 > 一个不需要打开 App 的记账工具：在 QQ 聊天框里说一句「午饭 25」，自动识别金额与类别、写入数据库，并实时返回本月余额与日均可用。
 
-<!-- 建议在这里放一张聊天截图 -->
+<!-- <img width="910" height="354" alt="image" src="https://github.com/user-attachments/assets/3aa297cb-80ca-4364-b383-db6e3332dc85" />
+ -->
 
 ---
 
