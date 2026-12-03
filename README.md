@@ -117,7 +117,7 @@ java -jar target/one-line-ledger-0.0.1-SNAPSHOT.jar
 
 ### 4. 配置 NapCat
 
-1. 登录 QQ 小号，开启 HTTP 服务器（端口 3000）
+1. 登录 QQ 小号，开启 HTTP 服务器（端口 3001）
 2. 新增 HTTP 客户端，上报地址：`http://127.0.0.1:8080/qq/message`
 3. 若返回 403，清空 HTTP 服务器的 Token
 
