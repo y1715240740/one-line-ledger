@@ -41,7 +41,7 @@ Controller ──> MessageService ──> BillService ──> MySQL
 
 | 层 | 技术 |
 |---|---|
-| 语言 | Java 25 |
+| 语言 | Java 17 |
 | 框架 | Spring Boot 3.5 / MyBatis-Plus 3.5 |
 | 数据库 | MySQL 8 |
 | 消息接入 | NapCat（OneBot 11 协议） |
