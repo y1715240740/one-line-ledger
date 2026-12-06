@@ -129,7 +129,7 @@ iOS 快捷指令 ──┼──→ 统一业务层 + MySQL ──┼── 网�
 
 | 层 | 选型 |
 |---|---|
-| 语言/框架 | Java 25 + Spring Boot 3 |
+| 语言/框架 | Java 17 + Spring Boot 3 |
 | 持久层 | MyBatis-Plus + MySQL 8 |
 | 消息接入 | NapCat（OneBot 11 协议，HTTP 上报） |
 | HTTP 客户端 | RestTemplate |
